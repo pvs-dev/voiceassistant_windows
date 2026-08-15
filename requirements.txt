@@ -1,0 +1,19 @@
+# Upper bounds are deliberate. A clean rebuild once jumped customtkinter 5.2 -> 6.0
+# and transformers 4 -> 5 silently; the UI happened to survive, but the next major
+# is a coin flip. Raise a ceiling on purpose, after running tests/.
+customtkinter>=5.2,<7          # UI toolkit for settings/history/onboarding
+pystray>=0.19.5,<0.20          # system tray icon
+Pillow>=10.0,<14               # tray icon rendering
+sounddevice>=0.4.6,<0.6        # microphone capture + audio playback
+numpy>=1.24,<3                 # audio buffers
+miniaudio>=1.59,<2             # MP3 decode for edge-tts output
+edge-tts>=6.1.9,<8             # online read-aloud voices
+pyperclip>=1.8.2,<2            # clipboard
+requests>=2.28,<3              # Gemini / Groq HTTP calls
+faster-whisper>=1.0,<2         # offline recognition (CTranslate2)
+rapidfuzz>=3.0,<4              # fuzzy matching for vocabulary corrections
+onnx-asr[cpu,hub]>=0.6,<1      # offline Parakeet models
+piper-tts>=1.5,<2              # offline read-aloud voices
+ruaccent>=1.5.8,<2             # Russian stress marks before Piper synthesis
+torch>=2.0,<3                  # RUPunct punctuation restoration (CPU wheel is fine)
+transformers>=4.40,<6          # RUPunct model runtime (also pulled by ruaccent)

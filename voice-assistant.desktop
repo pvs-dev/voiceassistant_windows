@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Voice Assistant
+Comment=Speech-to-text via hotkey (Right Ctrl)
+Exec=/home/dev/work/assistant/run.sh
+Icon=voice-assistant
+Terminal=false
+Categories=Utility;Accessibility;
+StartupNotify=false

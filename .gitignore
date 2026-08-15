@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / Inno Setup output
+build/
+dist/
+dist_installer/
+*.manifest
+
+# Local run / build artefacts
+_build.log
+_run_stdout.log
+_run_stderr.log
+*.zip
+
+# Generated preview assets
+icon_preview.png
+
+# Unrelated downloads that have collected in the project folder
+*.deb
+*.msi
+*.exe
